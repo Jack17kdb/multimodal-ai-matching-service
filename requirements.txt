@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+open-clip-torch
+torch
+pillow
+numpy
+redis
+redisvl
+python-dotenv
